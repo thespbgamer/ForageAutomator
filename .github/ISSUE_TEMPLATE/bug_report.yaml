@@ -35,7 +35,7 @@ body:
     id: version
     attributes:
       label: Mod Version
-      description: Select the version of SpawnMonstersRedux you're running.
+      description: Select the version of ForageAutomator you're running.
       options:
         - 1.0.0
       default: 0
