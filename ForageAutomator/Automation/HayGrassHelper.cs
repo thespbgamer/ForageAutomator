@@ -6,8 +6,13 @@ namespace ForageAutomator.Automation
 {
     internal static class HayGrassHelper
     {
-        public static bool IsHarvestable(GameLocation location, Vector2 tile, Grass grass)
+        public static bool IsHarvestable(GameLocation location, Vector2 tile, Grass? grass)
         {
+            if (grass == null)
+            {
+                return false;
+            }
+
             if (grass.grassType.Value < 1)
                 return false;
 

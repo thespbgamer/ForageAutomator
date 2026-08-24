@@ -29,8 +29,13 @@ namespace ForageAutomator.Automation
             return false;
         }
 
-        public static bool IsHarvestable(FruitTree tree)
+        public static bool IsHarvestable(FruitTree? tree)
         {
+            if (tree == null)
+            {
+                return false;
+            }
+
             if (tree.stump.Value)
                 return false;
 

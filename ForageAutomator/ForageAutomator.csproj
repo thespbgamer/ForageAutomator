@@ -10,6 +10,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RootNamespace>ForageAutomator</RootNamespace>
     <AssemblyName>ForageAutomator</AssemblyName>
+    <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup>
@@ -20,6 +21,7 @@
       <PackagePath>\</PackagePath>
     </None>
   </ItemGroup>
+
 
   <ItemGroup>
     <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
